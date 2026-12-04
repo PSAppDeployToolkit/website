@@ -124,7 +124,17 @@ export const solutions: Solution[] = [
     type: 'commercial',
     description: 'Cloud packaging automation that exports PSADT-powered apps directly into Intune.',
     worksWith: ['Intune'],
-    categories: ['Software Update Catalog', 'App Repackaging'],
+    categories: ['Software Update Catalog', 'App Repackaging', 'Deployment Automation'],
+  },
+  {
+    name: 'Pckgr RMM',
+    featured: false,
+    logo: '/images/solutions/pckgrrmm.png',
+    url: 'https://pckgr.com/rmm',
+    type: 'commercial',
+    description: 'RMM to deploy, patch, monitor and remote into devices using PSADT-powered apps from a private 2,000+ app repository.',
+    worksWith: ['Standalone'],
+    categories: ['Software Update Catalog', 'App Repackaging', 'Deployment Automation'],
   },
   {
     name: 'Raynet RayPack Studio',
