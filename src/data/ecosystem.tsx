@@ -119,7 +119,7 @@ export const solutions: Solution[] = [
   {
     name: 'Pckgr for Intune',
     featured: false,
-    logo: '/images/solutions/pckgr.png',
+    logo: '/images/solutions/pckgrintune.png',
     url: 'https://pckgr.com',
     type: 'commercial',
     description: 'Cloud packaging automation that exports PSADT-powered apps directly into Intune.',
