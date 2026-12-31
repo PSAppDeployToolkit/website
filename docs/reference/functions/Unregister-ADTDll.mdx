@@ -7,7 +7,7 @@ hide_table_of_contents: false
 
 ## SYNOPSIS
 
-Unregister a DLL file.
+Unregister a DLL or OCX file.
 
 ## SYNTAX
 
@@ -17,8 +17,8 @@ Unregister-ADTDll [-FilePath] <String> [-AsUser] [-WhatIf] [-Confirm] [<CommonPa
 
 ## DESCRIPTION
 
-The `Unregister-ADTDll` function unregisters a DLL file using regsvr32.exe.
-This function takes the path to the DLL file and attempts to unregister it using the regsvr32.exe utility.
+The `Unregister-ADTDll` function unregisters a DLL or OCX file using regsvr32.exe.
+This function takes the path to the file and attempts to unregister it using the regsvr32.exe utility.
 
 ## EXAMPLES
 
@@ -42,7 +42,7 @@ Unregisters the specified DLL file for the currently logged on user only.
 
 ### -FilePath
 
-Path to the DLL file.
+Path to the DLL or OCX file.
 
 ```yaml
 Type: String
